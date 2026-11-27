@@ -1,10 +1,6 @@
-# 🏜️ Vide un Désert — Cheat Menu (BepInEx 6)
+# 🏜️ Vide un Désert — Cheat Menu
 
-![C#](https://img.shields.io/badge/Langage-C%23%20(netstandard2.1)-239120?style=for-the-badge&logo=csharp)
-![Unity](https://img.shields.io/badge/Unity-6%20(6000.6.9f1%20Mono)-000000?style=for-the-badge&logo=unity)
-![BepInEx](https://img.shields.io/badge/ModLoader-BepInEx%206%20Unity.Mono-E09F3E?style=for-the-badge)
-![Harmony](https://img.shields.io/badge/Patching-HarmonyX-512BD4?style=for-the-badge)
-![Version](https://img.shields.io/badge/Version-4.2.0-success?style=for-the-badge)
+[![Release](https://img.shields.io/badge/Release-v4.2.0-2EA043?style=flat&logo=github&logoColor=white)](https://github.com/7c00bd/VideUnDesert-CheatMenu/releases) [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-F0B429?style=flat&logo=windows&logoColor=white)](https://github.com/7c00bd/VideUnDesert-CheatMenu) [![Jeu](https://img.shields.io/badge/Jeu%20Officiel-Vide%20un%20D%C3%A9sert-007EC6?style=flat&logo=itchdotio&logoColor=white)](https://aywenvideos.itch.io/vide-un-desert) [![BepInEx](https://img.shields.io/badge/BepInEx-6.0%20Mono-24B8A8?style=flat&logo=lightning&logoColor=white)](https://builds.bepinex.dev/projects/bepinex_be) [![C#](https://img.shields.io/badge/C%23-netstandard2.1-E6A176?style=flat&logo=dotnet&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/) [![Unity](https://img.shields.io/badge/Unity-6%20Mono-5AC8FA?style=flat&logo=unity&logoColor=white)](https://unity.com/) [![HarmonyX](https://img.shields.io/badge/HarmonyX-Runtime-007EC6?style=flat&logo=nuget&logoColor=white)](https://github.com/BepInEx/HarmonyX)
 
 > [!WARNING]
 > **AVERTISSEMENT IMPORTANT**
