@@ -1,0 +1,14 @@
+# Ignorer les fichiers du jeu original (ne jamais redistribuer le jeu)
+vide-un-desert-windows/
+
+# Builds & caches .NET / IDE
+CheatMenuMod/bin/
+CheatMenuMod/obj/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+
+# Archives locales
+*.zip

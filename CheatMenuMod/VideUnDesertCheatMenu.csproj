@@ -1,0 +1,92 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>VideUnDesertCheatMenu</AssemblyName>
+    <RootNamespace>VideUnDesertCheatMenu</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GameDir>$(MSBuildThisFileDirectory)..\vide-un-desert-windows</GameDir>
+    <ManagedDir>$(GameDir)\VideUnDesert_Data\Managed</ManagedDir>
+    <BepInExCoreDir>$(GameDir)\BepInEx\core</BepInExCoreDir>
+    <PluginsDir>$(GameDir)\BepInEx\plugins</PluginsDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx.Core">
+      <HintPath>$(BepInExCoreDir)\BepInEx.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BepInEx.Unity.Common">
+      <HintPath>$(BepInExCoreDir)\BepInEx.Unity.Common.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BepInEx.Unity.Mono">
+      <HintPath>$(BepInExCoreDir)\BepInEx.Unity.Mono.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(BepInExCoreDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(ManagedDir)\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(ManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>$(ManagedDir)\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>$(ManagedDir)\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(ManagedDir)\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>$(ManagedDir)\Unity.InputSystem.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Cinemachine">
+      <HintPath>$(ManagedDir)\Unity.Cinemachine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="VideUnDesert.Core">
+      <HintPath>$(ManagedDir)\VideUnDesert.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="VideUnDesert.DebugTools">
+      <HintPath>$(ManagedDir)\VideUnDesert.DebugTools.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="VideUnDesert.Gameplay">
+      <HintPath>$(ManagedDir)\VideUnDesert.Gameplay.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="VideUnDesert.Player">
+      <HintPath>$(ManagedDir)\VideUnDesert.Player.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="VideUnDesert.Progression">
+      <HintPath>$(ManagedDir)\VideUnDesert.Progression.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="VideUnDesert.UI">
+      <HintPath>$(ManagedDir)\VideUnDesert.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="DeployPlugin" AfterTargets="Build">
+    <PropertyGroup>
+      <EscapedPluginsDir>$([MSBuild]::Escape($(PluginsDir)))</EscapedPluginsDir>
+    </PropertyGroup>
+    <MakeDir Directories="$(EscapedPluginsDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(EscapedPluginsDir)" />
+  </Target>
+</Project>
